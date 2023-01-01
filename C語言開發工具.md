@@ -30,3 +30,5 @@ GNU Debugger ， 簡稱 GDB ，是 GNU 軟體系統中的除錯器，由於其�
 指令可參考這篇[gdb常用指令](https://github.com/riscv2os/riscv2os/wiki/riscvgdb)
 
 從介紹C語言到開發工具再到實作除錯，學會執行 RISC-V 上的程式專案並除錯。
+****
+[C 語言開發工具](https://github.com/riscv2os/riscv2os/wiki/ctool)
