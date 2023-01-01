@@ -9,12 +9,22 @@ riscv2os項目是一個專門為RISC-V處理器開發的開源操作系統。它
 關於RISC-V和riscv2os項目的一些重點：
 
 RISC-V是一個設計為簡單、模塊化且可擴展的開源指令集架構。
+
 ISA被分成基礎指令集和一組可選擴展，使得設計人員能夠將其量身定制為應用的特定需求。
+
 RISC-V是可供任何人免費使用的，並且有越來越多的開發人員和研究人員參與其工作。
+
 riscv2os項目是一個專門為RISC-V處理器開發的開源操作系統。它仍處於早期發展階段，但有潛力成為嵌入式系統和其他需要輕量級和靈活操作系統的應用的流行選擇。
+****
 
 RISC-V 官網 -- https://riscv.org/
+
 軟體 -- https://riscv.org/exchange/software/
+
 開發板 -- https://riscv.org/exchange/
+
 處理器原始碼 -- https://riscv.org/exchange/cores-socs/
+
 技術手冊 -- https://riscv.org/technical/specifications/
+****
+[RISC-V 處理器](https://github.com/riscv2os/riscv2os/wiki/riscvOverview)
