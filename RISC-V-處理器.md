@@ -41,6 +41,8 @@ RISC-V 官網 -- https://riscv.org/
 ## RICS-V 處理器的架構
 
 RISC-V是一種微處理器的設計架構，它包含32個整數暫存器和32個浮點暫存器。
+![Uploading image.png…](https://github.com/riscv2os/riscv2os/wiki/img/registers.png)
+
 
 其中某些暫存器有特殊的別名:
 
